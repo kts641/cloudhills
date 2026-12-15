@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://cloudhills.vercel.app/sitemap.xml

@@ -1,0 +1,17 @@
+{
+  "name": "뉴브 클라우드힐스 | 마곡 지식산업센터",
+  "short_name": "뉴브 클라우드힐스",
+  "description": "서울 강서구 마곡지구 D13블록 뉴브 클라우드힐스 지식산업센터 선시공 후분양·임대 공식 안내",
+  "start_url": "/",
+  "display": "standalone",
+  "lang": "ko",
+  "background_color": "#ffffff",
+  "theme_color": "#102e35",
+  "icons": [
+    {
+      "src": "assets/favicon.png",
+      "sizes": "157x154",
+      "type": "image/png"
+    }
+  ]
+}
