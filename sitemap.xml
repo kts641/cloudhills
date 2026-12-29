@@ -3,12 +3,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cloudhills.vercel.app/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://cloudhills.vercel.app/assets/visual-bg-03.jpg</image:loc>
-      <image:title>뉴브 클라우드힐스 마곡 지식산업센터 조감도</image:title>
+      <image:loc>https://cloudhills.vercel.app/assets/og-cloudhills.jpg</image:loc>
+      <image:title>뉴브 클라우드힐스 마곡 지식산업센터 야간 준공 전경</image:title>
       <image:caption>서울 강서구 마곡지구 D13블록 뉴브 클라우드힐스 전경</image:caption>
     </image:image>
     <image:image>
